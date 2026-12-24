@@ -1,8 +1,8 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/Azii-bot/Zorva_Updates_For_Pc/releases/download/v0.1.4/Zorva_Setup.exe",
+  "version": "0.1.6",
+  "url": "https://github.com/Azii-bot/Zorva_Updates_For_Pc/releases/download/v0.1.6/Zorva_Setup.exe",
   "sha256": "",
-  "app_url": "https://github.com/Azii-bot/Zorva_Updates_For_Pc/releases/download/v0.1.4/Zorva.exe",
+  "app_url": "https://github.com/Azii-bot/Zorva_Updates_For_Pc/releases/download/v0.1.6/Zorva.exe",
   "app_sha256": "",
   "mandatory": false
 }
